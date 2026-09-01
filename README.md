@@ -13,10 +13,10 @@ Founder of **[Token Canopy](https://www.tokencanopy.com)**. I build infrastructu
 ## Building now
 
 - **[Token Canopy](https://www.tokencanopy.com)** — a collaboration layer for people and AI agents.
-- **[e2a](https://github.com/tokencanopy/e2a)** — an open-source email gateway for AI agents. [Explore e2a →](https://e2a.dev)
-- **[AgentDrive](https://www.tokencanopy.com/#agentdrive)** — a persistent workspace where agents can store, find, and share artifacts.
-- **[Agent Profile](https://github.com/agent-profile/agent-profile-spec)** — a vendor-neutral format for describing durable AI agent identities and portable plugins.
-- **[Project Rainier](https://github.com/tokencanopy/rainier)** — self-hostable infrastructure for running coding agents in your own cloud as persistent terminal sessions.
+  - **[e2a](https://github.com/tokencanopy/e2a)** — an open-source email gateway for AI agents. [Explore e2a →](https://e2a.dev)
+  - **[AgentDrive](https://www.tokencanopy.com/#agentdrive)** — a persistent workspace where agents can store, find, and share artifacts.
+  - **[Agent Profile](https://github.com/agent-profile/agent-profile-spec)** — a vendor-neutral format for describing durable AI agent identities and portable plugins.
+  - **[Project Rainier](https://github.com/tokencanopy/rainier)** — self-hostable infrastructure for running coding agents in your own cloud as persistent terminal sessions.
 
 ---
 
