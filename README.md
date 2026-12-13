@@ -22,9 +22,9 @@ Founder of **[Token Canopy](https://www.tokencanopy.com)**. I build infrastructu
 
 ## Publications
 
-- **e2a: A Secure Agent-Native Email Gateway with Phishing and Prompt-Injection Defense**<br />
-  **Josh Zhang**, Helen Tan, Hongyuan Jia, Jingzhuo Hu, Xueyan Zhang<br />
-  *EMNLP 2026 System Demonstrations* · [Code](https://github.com/tokencanopy/e2a) · [Live system](https://e2a.dev)
+- **[e2a: A Secure Agent-Native Email Gateway with Phishing and Prompt-Injection Defense](https://aclanthology.org/2026.emnlp-demos.19/)**<br />
+  **Josh Zhang**, Hongyuan Jia, Xueyan Zhang, Hanzhi Tan, Jingzhuo Hu<br />
+  *EMNLP 2026 System Demonstrations* · [Paper](https://aclanthology.org/2026.emnlp-demos.19/) · [PDF](https://aclanthology.org/2026.emnlp-demos.19.pdf) · [Code](https://github.com/tokencanopy/e2a) · [Live system](https://e2a.dev)
 
 ---
 
