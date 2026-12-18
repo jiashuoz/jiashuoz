@@ -64,7 +64,7 @@ An email can hide instructions in HTML that a plain-text parser skips. We tested
 
 - **Compute and storage.** I've worked with Borg, Colossus, distributed tracing, and high-throughput storage systems at Google.
 - **Databases.** My experience spans distributed SQL and analytics with F1, Napa, Spanner, and BigQuery, as well as PostgreSQL and DuckDB.
-- **Distributed systems.** I implemented [Chord](https://people.csail.mit.edu/dln/papers/chord/chord.pdf), a protocol for locating keys across a changing set of nodes.
+- **Distributed systems.** Designed systems using durable queues, transactional outboxes, idempotent APIs, optimistic concurrency control, and distributed tracing. Familiar with replication, partitioning, consistent hashing, and consensus protocols including Raft and Paxos.
 
 ## Education
 
