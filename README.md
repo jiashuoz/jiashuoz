@@ -56,7 +56,7 @@ An email can hide instructions in HTML that a plain-text parser skips. We tested
 - **Data engineering agent.** I built a multi-agent system that won first place in a Google hackathon, then grew the project into a funded initiative with a dedicated team.
 - **[Cloud Workflows](https://cloud.google.com/workflows/docs).** I built parts of the language parser, compiler, and execution engine and led the launch of Google Cloud API connectors.
 
-**Resolve AI.** I worked on enterprise AI agent integrations and reliability before founding Token Canopy.
+**Resolve AI.** I worked with enterprise customers on the Forward Deployed Engineering (FDE) team.
 
 **[Stanford ADRC’s SPHERE Research Data Hub](https://adrc-sphere.stanford.edu/).** I built a reusable agent interface for the research portal with Prof. Zihuai He.
 
